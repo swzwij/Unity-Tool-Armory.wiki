@@ -1,12 +1,8 @@
 # Sheets - Spreadsheet Reader
 
----
-
 ## Overview
 
 Sheets is a C# class designed to facilitate the reading and processing of CSV data within the Unity game engine. This utility is particularly useful for handling spreadsheet data exported to CSV format.
-
----
 
 ## Installation
 
@@ -14,8 +10,6 @@ To use Sheets, follow these steps:
 
 1. Copy the `Sheets.cs` file into your Unity project's scripts directory.
 2. Ensure that your CSV files are placed in the `Resources` folder.
-
----
 
 ## Usage
 
