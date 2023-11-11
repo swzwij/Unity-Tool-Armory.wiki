@@ -1,5 +1,3 @@
-# Sheets - Spreadsheet Reader
-
 ## Overview
 
 Sheets is a C# class designed to facilitate the reading and processing of CSV data within the Unity game engine. This utility is particularly useful for handling spreadsheet data exported to CSV format.
