@@ -1,5 +1,3 @@
-# SingletonBehaviour - Unity Singleton Pattern for MonoBehaviour
-
 ## Overview
 
 `SingletonBehaviour` is a generic Unity Singleton pattern implementation designed for MonoBehaviour-derived classes. This pattern ensures that only one instance of the specified MonoBehaviour type exists within the Unity scene.
