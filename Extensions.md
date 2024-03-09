@@ -41,9 +41,3 @@ To use an extension in your Unity project, follow these steps:
 | `TryGetCachedComponent`       | Tries to retrieve a cached component of type T associated with the specified GameObject. If the component is cached, returns it; otherwise, fetches the component, caches it, and returns it. |
 | `GetOrAddComponent`    | Gets the specified component of type T from the GameObject. If the component doesn't exist, adds it and returns it.|
 | `HasComponent`    | Checks if a specified component is attached to the GameObject.|
-
-| Method | Description |
-|---|---|
-| Shuffle<T>(this List<T> list) | Randomly reorders the elements within a generic list of any type. This is achieved using a standard Fisher-Yates shuffle algorithm for efficiency and unbiased randomization.  |
-| SortBy<T, TKey>(this List<T> list, Func<T, TKey> keySelector) | Sorts the elements of a generic list based on a key extracted from each element via the provided keySelector function. It uses the Comparer<TKey>.Default for comparison, allowing sorting based on common data types.  |
-| CompareList<T>(this List<T> list1, List<T> list2) | Computes the symmetric difference between two lists. This means it returns a collection containing elements present in only one of the two input lists. |
